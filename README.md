@@ -25,16 +25,16 @@ inteligencia artificial aplicada y programas de escritorio para pequeños negoci
 - Programa de escritorio para Windows y web ligera para celulares, con acceso remoto seguro solo para administradores.
 - Usuarios con PIN cifrado (Argon2), informes con gráficas, exportación a Excel e impresión en impresoras térmicas (ESC/POS).
 
-**Veridex · Gestor de calidad de productos** *(proyecto en equipo)*
+**[Veridex · Gestor de calidad de productos](https://github.com/Andy-mw-develop/veridex)** *(proyecto en equipo)*
 - Flutter · Flask · PostgreSQL · Docker · YOLO.
 - App móvil que fotografía los productos en la línea de producción, detecta defectos en los empaques con un modelo de IA propio y los clasifica por calidad.
 - Roles de operario, supervisor y administrador, con un panel en tiempo real.
 
-**NextGen Motors** *(proyecto en equipo)*
+**[NextGen Motors](https://github.com/Andy-mw-develop/nextgen-motors)** *(proyecto en equipo)*
 - Java · Spring Boot · Swing · JPA · H2 · Maven.
 - Aplicación de escritorio para reservar vehículos, con procesamiento asíncrono y reactivo (Reactor/WebFlux) y caché (Caffeine).
 
-**Tecnotech**
+**[Tecnotech](https://github.com/Andy-mw-develop/tecnotech)**
 - React 19 · Vite · React Router.
 - Tienda en línea de tecnología (computadores, audífonos y celulares) con catálogo por categorías y carrito de compras, hecha como aplicación de una sola página (SPA).
 
@@ -74,16 +74,16 @@ and desktop programs for small businesses.
 - Windows desktop app plus a lightweight mobile web app, with secure remote access for administrators only.
 - PIN-protected users (Argon2), sales reports with charts, Excel export and ESC/POS thermal printing.
 
-**Veridex · Product quality manager** *(team project)*
+**[Veridex · Product quality manager](https://github.com/Andy-mw-develop/veridex)** *(team project)*
 - Flutter · Flask · PostgreSQL · Docker · YOLO.
 - Mobile app that photographs products on the production line, detects packaging defects with a custom-trained AI model and grades their quality.
 - Operator, supervisor and administrator roles, with a real-time dashboard.
 
-**NextGen Motors** *(team project)*
+**[NextGen Motors](https://github.com/Andy-mw-develop/nextgen-motors)** *(team project)*
 - Java · Spring Boot · Swing · JPA · H2 · Maven.
 - Desktop application for booking vehicles, with asynchronous and reactive processing (Reactor/WebFlux) and caching (Caffeine).
 
-**Tecnotech**
+**[Tecnotech](https://github.com/Andy-mw-develop/tecnotech)**
 - React 19 · Vite · React Router.
 - Online technology store (computers, headphones and phones) with a category catalog and shopping cart, built as a single-page application (SPA).
 
