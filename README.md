@@ -1,11 +1,11 @@
-# Hola, soy Carlos Andrés Montoya Quintero 👋
+# Hola, soy Carlos Andrés Montoya Quintero
 
-🇨🇴 Bogotá, Colombia · Estudiante de **Ingeniería de Sistemas**
+Bogotá, Colombia · Estudiante de **Ingeniería de Sistemas**
 
 Me gusta construir software que resuelva problemas reales: aplicaciones web y móviles, APIs,
 inteligencia artificial aplicada y programas de escritorio para pequeños negocios.
 
-### 🛠️ Tecnologías
+### Tecnologías
 
 | Área | Tecnologías |
 |---|---|
@@ -18,7 +18,7 @@ inteligencia artificial aplicada y programas de escritorio para pequeños negoci
 | **Inteligencia artificial** | Visión por computadora con YOLO (Ultralytics) · PyTorch |
 | **Herramientas** | Git y GitHub · Docker y Docker Compose · Maven · ESLint |
 
-### 🚀 Proyectos
+### Proyectos
 
 **[MONQUIN](https://github.com/Andy-mw-develop/monquin)**: punto de venta e inventario para pequeños comercios.
 - Rust · Slint · axum · PostgreSQL.
@@ -38,23 +38,23 @@ inteligencia artificial aplicada y programas de escritorio para pequeños negoci
 - React 19 · Vite · React Router.
 - Tienda en línea de tecnología (computadores, audífonos y celulares) con catálogo por categorías y carrito de compras, hecha como aplicación de una sola página (SPA).
 
-### 📫 Contacto
+### Contacto
 
-✉️ [montoyaquinteroca@gmail.com](mailto:montoyaquinteroca@gmail.com)
+[montoyaquinteroca@gmail.com](mailto:montoyaquinteroca@gmail.com)
 
 ---
 
 <details>
-<summary><b>🇬🇧 English</b></summary>
+<summary><b>English</b></summary>
 
-## Hi, I'm Carlos Andrés Montoya Quintero 👋
+## Hi, I'm Carlos Andrés Montoya Quintero
 
-🇨🇴 Bogotá, Colombia · **Systems Engineering** student
+Bogotá, Colombia · **Systems Engineering** student
 
 I enjoy building software that solves real problems: web and mobile apps, APIs, applied AI
 and desktop programs for small businesses.
 
-### 🛠️ Tech stack
+### Tech stack
 
 | Area | Technologies |
 |---|---|
@@ -67,7 +67,7 @@ and desktop programs for small businesses.
 | **Artificial intelligence** | Computer vision with YOLO (Ultralytics) · PyTorch |
 | **Tools** | Git & GitHub · Docker & Docker Compose · Maven · ESLint |
 
-### 🚀 Projects
+### Projects
 
 **[MONQUIN](https://github.com/Andy-mw-develop/monquin)**: point of sale and inventory system for small shops.
 - Rust · Slint · axum · PostgreSQL.
@@ -87,8 +87,8 @@ and desktop programs for small businesses.
 - React 19 · Vite · React Router.
 - Online technology store (computers, headphones and phones) with a category catalog and shopping cart, built as a single-page application (SPA).
 
-### 📫 Contact
+### Contact
 
-✉️ [montoyaquinteroca@gmail.com](mailto:montoyaquinteroca@gmail.com)
+[montoyaquinteroca@gmail.com](mailto:montoyaquinteroca@gmail.com)
 
 </details>
