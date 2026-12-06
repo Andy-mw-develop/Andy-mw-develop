@@ -2,23 +2,41 @@
 
 🇨🇴 Bogotá, Colombia · Estudiante de **Ingeniería de Sistemas**
 
-Me gusta construir software que resuelva problemas reales: desde aplicaciones web y móviles hasta
-programas de escritorio para pequeños negocios.
+Me gusta construir software que resuelva problemas reales: aplicaciones web y móviles, APIs,
+inteligencia artificial aplicada y programas de escritorio para pequeños negocios.
 
 ### 🛠️ Tecnologías
 
-**Lenguajes:** Python · Java · C++ · JavaScript (Node.js) · Rust
+| Área | Tecnologías |
+|---|---|
+| **Lenguajes** | Python · Java · Dart · JavaScript · Rust · C++ · SQL |
+| **Frontend web** | React (con Vite y React Router) · HTML · CSS |
+| **Móvil** | Flutter (cámara, WebSockets, Material Design) |
+| **Backend** | Flask (Flask-SocketIO, SQLAlchemy) · Spring Boot (JPA, WebFlux) · Node.js · axum (Rust) |
+| **Escritorio** | Java Swing · Slint (Rust) |
+| **Bases de datos** | PostgreSQL · H2 · bases de datos relacionales |
+| **Inteligencia artificial** | Visión por computadora con YOLO (Ultralytics) · PyTorch |
+| **Herramientas** | Git y GitHub · Docker y Docker Compose · Maven · ESLint |
 
-**Frameworks:** React · Flutter · Flask
+### 🚀 Proyectos
 
-**Bases de datos:** bases de datos relacionales (PostgreSQL, SQL)
+**[MONQUIN](https://github.com/Andy-mw-develop/monquin)**: punto de venta e inventario para pequeños comercios.
+- Rust · Slint · axum · PostgreSQL.
+- Programa de escritorio para Windows y web ligera para celulares, con acceso remoto seguro solo para administradores.
+- Usuarios con PIN cifrado (Argon2), informes con gráficas, exportación a Excel e impresión en impresoras térmicas (ESC/POS).
 
-### 🚀 Proyecto destacado
+**Veridex · Gestor de calidad de productos** *(proyecto en equipo)*
+- Flutter · Flask · PostgreSQL · Docker · YOLO.
+- App móvil que fotografía los productos en la línea de producción, detecta defectos en los empaques con un modelo de IA propio y los clasifica por calidad.
+- Roles de operario, supervisor y administrador, con un panel en tiempo real.
 
-**[MONQUIN](https://github.com/Andy-mw-develop/monquin)**: punto de venta e inventario para pequeños comercios, hecho en Rust.
-- Programa de escritorio para Windows con interfaz nativa (Slint).
-- Web ligera para celulares (axum + maud), con acceso remoto seguro solo para administradores.
-- PostgreSQL con migraciones, usuarios con PIN cifrado (Argon2), informes con gráficas, exportación a Excel e impresión en impresoras térmicas (ESC/POS).
+**NextGen Motors** *(proyecto en equipo)*
+- Java · Spring Boot · Swing · JPA · H2 · Maven.
+- Aplicación de escritorio para reservar vehículos, con procesamiento asíncrono y reactivo (Reactor/WebFlux) y caché (Caffeine).
+
+**Tecnotech**
+- React 19 · Vite · React Router.
+- Tienda en línea de tecnología (computadores, audífonos y celulares) con catálogo por categorías y carrito de compras, hecha como aplicación de una sola página (SPA).
 
 ### 📫 Contacto
 
@@ -33,22 +51,41 @@ programas de escritorio para pequeños negocios.
 
 🇨🇴 Bogotá, Colombia · **Systems Engineering** student
 
-I enjoy building software that solves real problems: from web and mobile apps to desktop programs for small businesses.
+I enjoy building software that solves real problems: web and mobile apps, APIs, applied AI
+and desktop programs for small businesses.
 
 ### 🛠️ Tech stack
 
-**Languages:** Python · Java · C++ · JavaScript (Node.js) · Rust
+| Area | Technologies |
+|---|---|
+| **Languages** | Python · Java · Dart · JavaScript · Rust · C++ · SQL |
+| **Web frontend** | React (with Vite and React Router) · HTML · CSS |
+| **Mobile** | Flutter (camera, WebSockets, Material Design) |
+| **Backend** | Flask (Flask-SocketIO, SQLAlchemy) · Spring Boot (JPA, WebFlux) · Node.js · axum (Rust) |
+| **Desktop** | Java Swing · Slint (Rust) |
+| **Databases** | PostgreSQL · H2 · relational databases |
+| **Artificial intelligence** | Computer vision with YOLO (Ultralytics) · PyTorch |
+| **Tools** | Git & GitHub · Docker & Docker Compose · Maven · ESLint |
 
-**Frameworks:** React · Flutter · Flask
+### 🚀 Projects
 
-**Databases:** relational databases (PostgreSQL, SQL)
+**[MONQUIN](https://github.com/Andy-mw-develop/monquin)**: point of sale and inventory system for small shops.
+- Rust · Slint · axum · PostgreSQL.
+- Windows desktop app plus a lightweight mobile web app, with secure remote access for administrators only.
+- PIN-protected users (Argon2), sales reports with charts, Excel export and ESC/POS thermal printing.
 
-### 🚀 Featured project
+**Veridex · Product quality manager** *(team project)*
+- Flutter · Flask · PostgreSQL · Docker · YOLO.
+- Mobile app that photographs products on the production line, detects packaging defects with a custom-trained AI model and grades their quality.
+- Operator, supervisor and administrator roles, with a real-time dashboard.
 
-**[MONQUIN](https://github.com/Andy-mw-develop/monquin)**: point of sale and inventory system for small shops, built in Rust.
-- Native Windows desktop app (Slint).
-- Lightweight mobile web app (axum + maud), with secure remote access for administrators only.
-- PostgreSQL with migrations, PIN-protected users (Argon2), sales reports with charts, Excel export and ESC/POS thermal printing.
+**NextGen Motors** *(team project)*
+- Java · Spring Boot · Swing · JPA · H2 · Maven.
+- Desktop application for booking vehicles, with asynchronous and reactive processing (Reactor/WebFlux) and caching (Caffeine).
+
+**Tecnotech**
+- React 19 · Vite · React Router.
+- Online technology store (computers, headphones and phones) with a category catalog and shopping cart, built as a single-page application (SPA).
 
 ### 📫 Contact
 
